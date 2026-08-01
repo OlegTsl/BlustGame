@@ -1,0 +1,419 @@
+{
+  "version": "1.0.1",
+  "map": {
+    "scripts.meta": {
+      "time": 1785408083072.3853
+    },
+    "scripts": {
+      "time": 1785494652873.794,
+      "uuid": "adaae1f5-b07e-4598-b4f7-6bce01b35965"
+    },
+    "scenes.meta": {
+      "time": 1785408099411.233
+    },
+    "scenes": {
+      "time": 1785408112747.5627,
+      "uuid": "182fdec5-c8b3-423c-a00d-0ae56ce4e828"
+    },
+    "scenes/MainScene.scene.meta": {
+      "time": 1785408112749.8413
+    },
+    "scenes/MainScene.scene": {
+      "time": 1785439555434.289,
+      "uuid": "dddede89-5811-4ce4-9070-f54e184b0be7"
+    },
+    "resources.meta": {
+      "time": 1785408251126.0732
+    },
+    "resources": {
+      "time": 1785432478695.942,
+      "uuid": "2494fa89-5e14-4e2e-915d-6404122c4a08"
+    },
+    "scripts/board.meta": {
+      "time": 1785417977249.4192
+    },
+    "scripts/board": {
+      "time": 1785428049279.0947,
+      "uuid": "c864103e-c72b-48e6-b3ce-94cd60c2f539"
+    },
+    "scripts/board/cell.meta": {
+      "time": 1785419584054.8184
+    },
+    "scripts/board/cell": {
+      "time": 1785479891352.7512,
+      "uuid": "f584dff3-b49b-42a7-a4c0-714291ef6211"
+    },
+    "scripts/board/cell/CellData.ts.meta": {
+      "time": 1785419446370.8774
+    },
+    "scripts/board/cell/CellData.ts": {
+      "time": 1785435284279.248,
+      "uuid": "f6e6ab16-ca60-4d85-9d06-b0cebcf527be"
+    },
+    "scripts/board/cell/CellView.ts.meta": {
+      "time": 1785418909831.7107
+    },
+    "scripts/board/cell/CellView.ts": {
+      "time": 1785505236989.9194,
+      "uuid": "b2b67136-d536-4819-a66f-a9a55959510f"
+    },
+    "scripts/board/grid.meta": {
+      "time": 1785419594619.7808
+    },
+    "scripts/board/grid": {
+      "time": 1785479891352.8718,
+      "uuid": "5f012baf-2b00-4a3a-959f-677dbbe2acef"
+    },
+    "scripts/board/cell/CellBuilder.ts.meta": {
+      "time": 1785420052151.564
+    },
+    "scripts/board/cell/CellBuilder.ts": {
+      "time": 1785498591033.6978,
+      "uuid": "d8dd6f66-de7a-4e17-bee5-ae203eb1d74e"
+    },
+    "scripts/board/cell/CellExtensions.ts.meta": {
+      "time": 1785420778976.546
+    },
+    "scripts/board/cell/CellExtensions.ts": {
+      "time": 1785420833231.2317,
+      "uuid": "6b43d2c0-1083-4fa7-b1ef-a7a5d13ddc08"
+    },
+    "scripts/board/grid/GridView.ts.meta": {
+      "time": 1785422492193.3193
+    },
+    "scripts/board/grid/GridView.ts": {
+      "time": 1785433893583.1086,
+      "uuid": "37dd446c-b308-4bae-b044-f2b69f060b3d"
+    },
+    "scripts/board/grid/GridBuilder.ts.meta": {
+      "time": 1785423391529.9197
+    },
+    "scripts/board/grid/GridBuilder.ts": {
+      "time": 1785498700838.774,
+      "uuid": "4f627f83-b11f-4c46-988b-5aa9ab079be2"
+    },
+    "scripts/level.meta": {
+      "time": 1785425758713.6924
+    },
+    "scripts/level": {
+      "time": 1785479891352.3628,
+      "uuid": "0cf6709d-9454-47d4-89ec-d319d28c2f10"
+    },
+    "scripts/level/LevelView.ts.meta": {
+      "time": 1785425775324.043
+    },
+    "scripts/level/LevelView.ts": {
+      "time": 1785492341889.5525,
+      "uuid": "39776a0a-e2c9-40d5-9941-24efd199d558"
+    },
+    "scripts/level/LevelBuilder.ts.meta": {
+      "time": 1785426482906.467
+    },
+    "scripts/level/LevelBuilder.ts": {
+      "time": 1785495238653.6548,
+      "uuid": "7367a7ee-edb6-4106-a38a-e413a601cbf2"
+    },
+    "scripts/level/LevelController.ts.meta": {
+      "time": 1785428049300.009
+    },
+    "scripts/level/LevelController.ts": {
+      "time": 1785506687880.3464,
+      "uuid": "25762283-bfb4-4627-bb2d-d339b62812cb"
+    },
+    "resources/prefabs.meta": {
+      "time": 1785417719219.0474
+    },
+    "resources/prefabs": {
+      "time": 1785425711294.798,
+      "uuid": "7dd0463a-cd5b-4c27-9fcd-15839482c5ed"
+    },
+    "resources/prefabs/Level.prefab.meta": {
+      "time": 1785425711296.9285
+    },
+    "resources/prefabs/Level.prefab": {
+      "time": 1785434753699.9216,
+      "uuid": "37c1c392-8459-444b-9c55-9573cf5ec833"
+    },
+    "resources/prefabs/Grid.prefab.meta": {
+      "time": 1785422425539.8787
+    },
+    "resources/prefabs/Grid.prefab": {
+      "time": 1785422716232.4426,
+      "uuid": "b6b8d73e-ba99-4680-9372-d9fb339f6170"
+    },
+    "resources/prefabs/Cell.prefab.meta": {
+      "time": 1785417748890.2405
+    },
+    "resources/prefabs/Cell.prefab": {
+      "time": 1785439424673.6304,
+      "uuid": "0ee54111-c33f-48c8-9825-06785f7d5b64"
+    },
+    "resources/cells.meta": {
+      "time": 1785417731422.8423
+    },
+    "resources/cells": {
+      "time": 1785432613786.885,
+      "uuid": "bbdb016c-9316-40e9-ae7e-8935b8642fa6"
+    },
+    "resources/cells/cell_blue.png.meta": {
+      "time": 1785408251147.7861
+    },
+    "resources/cells/cell_blue.png": {
+      "time": 1751977963547.5918,
+      "uuid": "b48c8ad7-65cf-4f80-bb37-0f17c4645f34"
+    },
+    "resources/cells/cell_green.png.meta": {
+      "time": 1785408251147.5396
+    },
+    "resources/cells/cell_green.png": {
+      "time": 1751977963547.8062,
+      "uuid": "d2a33488-6855-4597-9f93-0e2563960d8b"
+    },
+    "resources/cells/cell_red.png.meta": {
+      "time": 1785408251146.9607
+    },
+    "resources/cells/cell_red.png": {
+      "time": 1751977963548.0205,
+      "uuid": "61ade556-f3c8-4681-af9c-c48084d73ce5"
+    },
+    "resources/cells/cell_yellow.png.meta": {
+      "time": 1785408251145.8635
+    },
+    "resources/cells/cell_yellow.png": {
+      "time": 1751977963548.232,
+      "uuid": "d946372e-8e11-4387-bdac-f96ffe53c95a"
+    },
+    "scripts/board/grid/GridData.ts.meta": {
+      "time": 1785435463394.7932
+    },
+    "scripts/board/grid/GridData.ts": {
+      "time": 1785435315479.3857,
+      "uuid": "873e56f3-94a8-434e-8697-30306025cc55"
+    },
+    "scripts/context.meta": {
+      "time": 1785437734116.8674
+    },
+    "scripts/context/Context.ts.meta": {
+      "time": 1785437734143.0525
+    },
+    "scripts/context": {
+      "time": 1785437734101.8164,
+      "uuid": "4a1e7fe3-eae7-4668-9a0f-82d42feb4ccb"
+    },
+    "scripts/context/Context.ts": {
+      "time": 1785499229842.792,
+      "uuid": "528dab84-13b6-48c0-8f8e-40d62bd856f5"
+    },
+    "scripts/events.meta": {
+      "time": 1785439338728.9778
+    },
+    "scripts/events": {
+      "time": 1785506690764.1816,
+      "uuid": "4b81e3d9-00f6-4fab-a318-68437356f5e6"
+    },
+    "scripts/events/GameEventsBus.ts.meta": {
+      "time": 1785478156222.983
+    },
+    "scripts/events/IGameEvent.ts.meta": {
+      "time": 1785478156223.3723
+    },
+    "scripts/board/cell/CellController.ts.meta": {
+      "time": 1785478156223.585
+    },
+    "scripts/events/GameEventsBus.ts": {
+      "time": 1785488983034.2834,
+      "uuid": "0d374505-a1b2-4dea-88a7-072e727ecb49"
+    },
+    "scripts/events/IGameEvent.ts": {
+      "time": 1785489088624.8564,
+      "uuid": "cc11b012-007f-4e08-b260-c00449a0e5ca"
+    },
+    "scripts/board/cell/CellController.ts": {
+      "time": 1785479603693.102,
+      "uuid": "bd9a1f6c-381f-4af0-94f9-0fac843cf348"
+    },
+    "scripts/events/CellSelectedEvent.ts.meta": {
+      "time": 1785478408715.4788
+    },
+    "scripts/events/CellSelectedEvent.ts": {
+      "time": 1785489110798.1318,
+      "uuid": "59caf83e-9168-43d7-989f-3f048daf923f"
+    },
+    "scripts/processors.meta": {
+      "time": 1785479891362.5405
+    },
+    "scripts/level/LevelModel.ts.meta": {
+      "time": 1785479891370.84
+    },
+    "scripts/processors/InputProcessor.ts.meta": {
+      "time": 1785479891371.3928
+    },
+    "scripts/board/cell/CellModel.ts.meta": {
+      "time": 1785479891371.9175
+    },
+    "scripts/board/grid/GridModel.ts.meta": {
+      "time": 1785479891372.6255
+    },
+    "scripts/processors": {
+      "time": 1785506690766.7842,
+      "uuid": "abd2255b-5638-45ee-879b-603a4c07cf34"
+    },
+    "scripts/level/LevelModel.ts": {
+      "time": 1785492358147.3767,
+      "uuid": "6cb9251c-156d-48f0-93dc-1797511d1239"
+    },
+    "scripts/processors/InputProcessor.ts": {
+      "time": 1785506527964.3135,
+      "uuid": "4f94b254-6fae-4982-b711-c908c68f30e0"
+    },
+    "scripts/board/cell/CellModel.ts": {
+      "time": 1785505175904.7622,
+      "uuid": "a1a410a2-9c62-4c67-91e7-f322a417f21e"
+    },
+    "scripts/board/grid/GridModel.ts": {
+      "time": 1785479844333.2212,
+      "uuid": "fd2fbdb7-6ba3-46c1-9057-b080c36eecc3"
+    },
+    "scripts/processors/IProcessor.ts.meta": {
+      "time": 1785480612433.5872
+    },
+    "scripts/processors/ProcessorRegistry.ts.meta": {
+      "time": 1785480612433.8752
+    },
+    "scripts/processors/IProcessor.ts": {
+      "time": 1785480194418.195,
+      "uuid": "ada28a5e-fa9d-4733-8520-f477a882f173"
+    },
+    "scripts/processors/ProcessorRegistry.ts": {
+      "time": 1785480214348.1204,
+      "uuid": "95a746b0-d0a6-410d-bdae-fc25c2e033ea"
+    },
+    "scripts/events/SwapRequestedEvent.ts.meta": {
+      "time": 1785481247209.6921
+    },
+    "scripts/events/SwapRequestedEvent.ts": {
+      "time": 1785489104852.3103,
+      "uuid": "38e081f0-30e8-451c-b727-5888ae622dc8"
+    },
+    "scripts/events/SwapExecutedEvent.ts.meta": {
+      "time": 1785482056158.5735
+    },
+    "scripts/processors/SwapProcessor.ts.meta": {
+      "time": 1785482056159.3174
+    },
+    "scripts/events/SwapExecutedEvent.ts": {
+      "time": 1785489094777.0178,
+      "uuid": "d2b4ead9-aed8-44d7-a90b-cc40ccfc5d2b"
+    },
+    "scripts/processors/SwapProcessor.ts": {
+      "time": 1785504963868.2454,
+      "uuid": "45bc2367-0ec1-4368-8b0b-fcc4f8eb93c3"
+    },
+    "scripts/helpers.meta": {
+      "time": 1785488076057.3245
+    },
+    "scripts/helpers/Helpers.ts.meta": {
+      "time": 1785488076077.61
+    },
+    "scripts/processors/VisualProcessor.ts.meta": {
+      "time": 1785488076081.8865
+    },
+    "scripts/helpers": {
+      "time": 1785488076046.251,
+      "uuid": "d5c52b6b-b88c-4528-bf08-56fb81d1bad9"
+    },
+    "scripts/helpers/Helpers.ts": {
+      "time": 1785499200570.2856,
+      "uuid": "08d5040a-5c23-49d4-a3db-2295d64b655a"
+    },
+    "scripts/processors/VisualProcessor.ts": {
+      "time": 1785506422499.1426,
+      "uuid": "564889bc-ddcb-4cd9-9d83-53030be5150b"
+    },
+    "scripts/processors/MatchProcessor.ts.meta": {
+      "time": 1785492621514.0374
+    },
+    "scripts/processors/MatchProcessor.ts": {
+      "time": 1785505978236.0706,
+      "uuid": "424da912-710c-4d9b-8d80-8fac429c3b7c"
+    },
+    "scripts/resources.meta": {
+      "time": 1785494652886.5662
+    },
+    "scripts/resources/ResourcesManager.ts.meta": {
+      "time": 1785494652930.0627
+    },
+    "scripts/resources": {
+      "time": 1785494652880.7646,
+      "uuid": "95afb026-4dd3-432c-880f-fd6488afdcb5"
+    },
+    "scripts/resources/ResourcesManager.ts": {
+      "time": 1785494134619.817,
+      "uuid": "cc267585-f381-4657-a200-7eefa6e63470"
+    },
+    "scripts/events/CellsRemovedEvent.ts.meta": {
+      "time": 1785495478144.2014
+    },
+    "scripts/events/CellsRemovedEvent.ts": {
+      "time": 1785495471478.3235,
+      "uuid": "eedb371b-9df5-4003-9eaa-b23009287649"
+    },
+    "scripts/events/CellsDroppedEvent.ts.meta": {
+      "time": 1785495737493.6924
+    },
+    "scripts/events/CellsDroppedEvent.ts": {
+      "time": 1785495549036.7776,
+      "uuid": "48767d48-e7b5-4bd5-9de1-bbce680d0811"
+    },
+    "scripts/events/BoardFallEvent.ts.meta": {
+      "time": 1785496743033.5896
+    },
+    "scripts/processors/DropProcessor.ts.meta": {
+      "time": 1785496743033.8254
+    },
+    "scripts/processors/SpawnProcessor.ts.meta": {
+      "time": 1785496743033.967
+    },
+    "scripts/events/BoardFallEvent.ts": {
+      "time": 1785497230523.866,
+      "uuid": "79b0ee38-7ac6-4e8c-a1af-0201a1f8534f"
+    },
+    "scripts/processors/DropProcessor.ts": {
+      "time": 1785504047972.2107,
+      "uuid": "057226d3-8109-4738-8f97-488772575817"
+    },
+    "scripts/processors/SpawnProcessor.ts": {
+      "time": 1785504070812.2312,
+      "uuid": "034bead1-cae9-433d-ab92-648a4a85f840"
+    },
+    "scripts/events/SwapCompletedEvent.ts.meta": {
+      "time": 1785505987594.3293
+    },
+    "scripts/events/SwapFailedEvent.ts.meta": {
+      "time": 1785505987595.07
+    },
+    "scripts/events/SwapCompletedEvent.ts": {
+      "time": 1785505692789.8342,
+      "uuid": "6a71d4bb-131a-4829-8f77-68712eb86f33"
+    },
+    "scripts/events/SwapFailedEvent.ts": {
+      "time": 1785504929674.0369,
+      "uuid": "eb309277-de18-486b-a9eb-f8f064e10a44"
+    },
+    "scripts/events/BoardSettledEvent.ts.meta": {
+      "time": 1785506690777.2793
+    },
+    "scripts/processors/MatchCheckProcessor.ts.meta": {
+      "time": 1785506690777.7363
+    },
+    "scripts/events/BoardSettledEvent.ts": {
+      "time": 1785506402086.122,
+      "uuid": "a2500784-0c54-4b5a-ad24-2ba3b7b633bf"
+    },
+    "scripts/processors/MatchCheckProcessor.ts": {
+      "time": 1785506628828.1526,
+      "uuid": "22c6cba9-9943-4a33-921c-8f3a5fcb6d95"
+    }
+  },
+  "missing": {}
+}
